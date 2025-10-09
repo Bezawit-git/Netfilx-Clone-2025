@@ -1,0 +1,105 @@
+/* Outer */
+.footer_outer_container {
+    background-color: #111;
+    color: grey;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    margin-top: 80px;
+}
+
+.footer_inner_container {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer_icons svg {
+    vertical-align: middle;
+    font-size: 24px;      /* adjust size as needed */
+}
+
+
+/* Social Icons */
+.footer_icons {
+    display: flex;
+    gap: 20px;
+    color: #fff;
+    font-size: 24px;
+    align-items: center;   /* ✅ vertically align icons */
+    overflow: visible;     /* ✅ prevent clipping */
+    margin-bottom: 20px;
+}
+.footer_icons svg {
+    vertical-align: middle;
+    font-size: 28px;
+}
+
+/* Links */
+.footer_data {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.footer_data ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer_data ul li {
+    cursor: pointer;
+    font-size: 12px;
+    transition: color 0.3s;
+}
+
+.footer_data ul li:hover {
+    color: #fff;
+}
+
+.service_code {
+    display: inline-block;
+    border: 1px solid grey;
+    color: grey;
+    padding: 6px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 10px;       /* 👈 keep a small space above */
+    margin-bottom: 2px;     /* 👈 very small gap below */
+    transition: all 0.3s;
+}
+
+.copy_write {
+    font-size: 12px;
+    color: grey;
+    text-align: left;
+    margin-top: 0;          /* 👈 remove extra space above */
+}
+
+.service_code:hover {
+    color: white;
+    border-color: white;
+}
+
+/* Optional: Responsive */
+@media (max-width: 768px) {
+    .footer_inner_container {
+        width: 90%;
+        align-items: center;
+    }
+    .footer_data {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_data ul {
+        align-items: center;
+    }
+    .service_code, .copy_write {
+        text-align: center;
+    }
+}
