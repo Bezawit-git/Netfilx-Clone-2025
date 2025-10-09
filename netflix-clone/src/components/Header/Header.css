@@ -1,0 +1,59 @@
+/* Outer container for the whole header */
+*{  
+  margin: 0;
+  padding: 0;
+}
+.header_outer_container {
+  width: 100%;               /* full width */
+  background-color: black;   /* solid black background */
+  position: fixed;           /* stick to top */
+  top: 0;
+  left: 0;
+  z-index: 1000;             /* stays above other content */
+  height: 10vh;              /* adjust as needed */
+  display: flex;
+  align-items: center;
+  transition: all 0.5s ease-in;
+}
+
+/* Inner container for spacing left and right */
+.header_container {
+  width: 90%;
+  display: flex;
+  justify-content: space-between; /* left menu left, right menu right */
+  align-items: center;
+  margin: 0 auto; /* center horizontally */
+}
+
+/* Left side menu items */
+.header_left ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  color: white;
+}
+
+/* Right side (search icon) */
+.header_right li{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;   /* increased spacing between icons */
+}
+
+
+.header_right svg {
+  color: white;       /* make icon visible */
+  font-size: 24;
+  gap: 20px;
+  cursor: pointer;
+}
+
+/* Netflix logo */
+.netflix_logo {
+  height: 40px;       /* adjust as needed */
+  width: auto;
+  display: block;
+  background: transparent;
+}
