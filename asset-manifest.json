@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Netfilx-Clone-2025/static/css/main.326e075f.css",
+    "main.js": "/Netfilx-Clone-2025/static/js/main.da961f41.js",
+    "static/media/Netflix_2015_logo.svg": "/Netfilx-Clone-2025/static/media/Netflix_2015_logo.5787551b8de42aef368c379572555ada.svg",
+    "index.html": "/Netfilx-Clone-2025/index.html",
+    "main.326e075f.css.map": "/Netfilx-Clone-2025/static/css/main.326e075f.css.map",
+    "main.da961f41.js.map": "/Netfilx-Clone-2025/static/js/main.da961f41.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.326e075f.css",
+    "static/js/main.da961f41.js"
+  ]
+}
