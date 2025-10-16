@@ -1,8 +1,8 @@
-import React, {useEffect, useState} from 'react';
+import React, { useEffect, useState } from "react";
 import "./Row.css";
-import axios from '../../../utils/axios';
+import axios from "../../../utils/axios";
 import movieTrailer from "movie-trailer";
-import YouTube from 'react-youtube';
+import YouTube from "react-youtube";
 
 const Row = ({ title, fetchUrl, isLargeRow, direction = "left" }) => {
   const [movies, setMovie] = useState([]);
@@ -64,7 +64,10 @@ const Row = ({ title, fetchUrl, isLargeRow, direction = "left" }) => {
     <div className="row">
       <h1>{title}</h1>
       <div
-        className={`row__posters ${ direction === "left" ? "scroll-left" : "scroll-right"}`}>
+        className={`row__posters ${
+          direction === "left" ? "scroll-left" : "scroll-right"
+        }`}
+      >
         {movies?.map((movie, index) => (
           <img
             onClick={() => handleClick(movie)}
