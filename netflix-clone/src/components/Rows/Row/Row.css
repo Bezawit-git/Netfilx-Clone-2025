@@ -1,0 +1,56 @@
+.row__poster{
+    width: 100%;
+    object-fit: contain;
+    max-height: 100px;
+    transition: transform 450ms;
+    margin-right: 10px;
+}
+.row__posters{
+    display: flex;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    padding: 10px;
+    scroll-behavior: smooth;
+    margin-bottom: 0;
+}
+.row__posters::-webkit-scrollbar{
+    display: none;
+}
+.row__posters.scroll-left {
+    animation: scrollLeft 30s linear infinite;
+}
+
+.row__posters.scroll-right {
+    animation: scrollRight 30s linear infinite;
+}
+
+@keyframes scrollLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-20%); }
+}
+
+@keyframes scrollRight {
+    0% { transform: translateX(-20%); }
+    100% { transform: translateX(0); }
+}
+
+/* pause on hover */
+.row__posters:hover {
+    animation-play-state: paused;
+}
+
+.row__poster:hover{
+    transform: scale(1.09);
+}
+.row__posterLarge{
+    max-height: 250px;
+    margin-bottom: 0; /* remove extra space */
+}
+.row__posterLarge:hover{
+    transform: scale(1.09);
+}
+.row{
+    margin-left: 20px;
+    margin-bottom: 0px; /* small gap between rows */
+    color: white;
+}
